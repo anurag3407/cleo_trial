@@ -1,0 +1,99 @@
+:root {
+  --cleo-primary: #1a73e8;
+  --cleo-bg: #ffffff;
+  --cleo-text: #333333;
+}
+
+.cleo-widget-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.cleo-widget-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--cleo-primary);
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.cleo-widget-button:hover {
+  transform: scale(1.05);
+}
+
+.cleo-widget-modal {
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  width: 350px;
+  height: 500px;
+  background: var(--cleo-bg);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cleo-widget-header {
+  background: var(--cleo-primary);
+  color: white;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cleo-widget-header h4 {
+  margin: 0;
+}
+
+.cleo-widget-header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cleo-widget-body {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  color: var(--cleo-text);
+}
+
+.cleo-widget-footer {
+  padding: 16px;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 8px;
+}
+
+.cleo-widget-footer input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+}
+
+.cleo-widget-footer button {
+  background: var(--cleo-primary);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}

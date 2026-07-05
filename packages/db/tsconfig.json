@@ -1,0 +1,8 @@
+{
+  "extends": "@cleo/config/tsconfig/library.json",
+  "compilerOptions": {
+    "moduleResolution": "Bundler",
+    "module": "ESNext"
+  },
+  "include": ["src", "drizzle.config.ts"]
+}

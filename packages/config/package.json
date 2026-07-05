@@ -1,0 +1,40 @@
+{
+  "name": "@cleo/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./env": {
+      "import": "./dist/env.js",
+      "require": "./dist/env.cjs"
+    },
+    "./eslint": {
+      "import": "./dist/eslint.js",
+      "require": "./dist/eslint.cjs"
+    },
+    "./tsconfig/*": "./tsconfig/*"
+  },
+  "scripts": {
+    "dev": "tsup --watch",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsup": "^8.2.4",
+    "typescript": "^5.5.4",
+    "eslint": "^9.9.0",
+    "typescript-eslint": "^8.2.0",
+    "@eslint/js": "^9.9.0",
+    "@types/node": "^22.0.0"
+  }
+}

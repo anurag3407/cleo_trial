@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "tailwindcss/plugin";
+
+@theme {
+  --color-background: #FBF7EF;
+  --color-foreground: #1E1B16;
+  
+  --color-card: #FBF7EF;
+  --color-card-foreground: #1E1B16;
+  
+  --color-popover: #FBF7EF;
+  --color-popover-foreground: #1E1B16;
+  
+  --color-primary: #F2A25C;
+  --color-primary-foreground: #1E1B16;
+  
+  --color-secondary: #F1EAE0;
+  --color-secondary-foreground: #1E1B16;
+  
+  --color-muted: #F1EAE0;
+  --color-muted-foreground: #7C6BA8;
+  
+  --color-accent: #F1EAE0;
+  --color-accent-foreground: #1E1B16;
+  
+  --color-destructive: #C24E3A;
+  --color-destructive-foreground: #FBF7EF;
+  
+  --color-border: #E8ECF7;
+  --color-input: #E8ECF7;
+  --color-ring: #F2A25C;
+  
+  --radius: 8px;
+
+  /* CLEO custom accents */
+  --color-night: #101423;
+  --color-night-2: #1A2138;
+  --color-dusk: #7C6BA8;
+  --color-dawn: #F2A25C;
+  --color-dawn-deep: #E0704A;
+  --color-day: #FBF7EF;
+  --color-ink: #1E1B16;
+  --color-moon: #E8ECF7;
+  --color-signal: #8FD6B4;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}

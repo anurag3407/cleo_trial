@@ -1,0 +1,1 @@
+ALTER TABLE "automations" ADD COLUMN "stats" jsonb DEFAULT '{"started":0,"completed":0,"converted":0}'::jsonb NOT NULL;
